@@ -1,9 +1,16 @@
 
+
 {
   "name": "hosting",
+  "main": "src/index.js",
   "compatibility_date": "2026-12-22",
   "assets": {
     "directory": ".",
-    "not_found_handling": "single-page-application"
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*"]
+  },
+  "ai": {
+    "binding": "AI"
   }
 }
