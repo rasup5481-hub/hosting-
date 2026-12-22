@@ -1,0 +1,8 @@
+
+src/
+wrangler.jsonc
+.assetsignore
+package.json
+package-lock.json
+README.md
+.gitignore
