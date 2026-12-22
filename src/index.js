@@ -1,4 +1,6 @@
 
+<head>
+  <meta name="google-site-verification" content="sfW-Mb3bReo3N4Sg_5wfOLP8h6uUzGheSImpk4agLZw" />
 const MODEL = "@cf/google/gemma-4-26b-a4b-it";
 const MAX_TEXT_CHARS = 15000;
 const MAX_PASSAGE_CHARS = 4000;
